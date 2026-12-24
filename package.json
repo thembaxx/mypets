@@ -17,30 +17,30 @@
   },
   "dependencies": {
     "@fontsource/dm-sans": "5.3.1",
-    "@fontsource/fraunces": "5.3.1",
+    "@fontsource/fraunces": "5.3.2",
     "@huggingface/transformers": "4.3.2",
     "@mlc-ai/web-llm": "0.2.89",
     "@phosphor-icons/react": "2.1.10",
     "@react-three/fiber": "9.8.2",
     "@vercel/analytics": "^2.0.1",
     "motion": "14.9.0",
-    "next": "16.5.0",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "@types/node": "26.6.11",
-    "@types/react": "19.3.3",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@types/three": "0.187.0",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "@types/three": "0.188.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
-    "tsx": "4.23.15",
-    "typescript": "7.0.2"
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
   },
   "overrides": {
     "sharp": "0.35.6"
